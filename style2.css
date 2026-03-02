@@ -1,0 +1,8 @@
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #222;
+    color: white;
+}
